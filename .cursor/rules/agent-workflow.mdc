@@ -13,6 +13,10 @@ alwaysApply: true
 
 - Environment is ready (dotnet 9.0.315, docker 28.4.0). **Don't check it.**
 
+## New projects
+
+- Whenever we add a project in a new technology, **immediately create a proper `.gitignore`** for that technology (e.g. .NET, Node.js/React).
+
 ## Project specifications
 
 Follow the specifications in `.cursor/specs/`:
